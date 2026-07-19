@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "superautoclicker"
+version = "2.0.0"
+description = "Autoclicker multiplataforma com GUI (Tkinter) e modo CLI: perfis salvos, sequência de pontos e atalho global."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "RyanBordin" }]
+dependencies = [
+    "pynput>=1.7.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/RyanBordin/superautoclicker"
+
+[project.scripts]
+autoclicker = "autoclicker.__main__:run"
+
+[tool.setuptools.packages.find]
+where = ["src"]
